@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart'; // N'oubliez pas d'ajouter ce package
+import 'package:google_fonts/google_fonts.dart';
+// N'oubliez pas d'ajouter ce package
 
 class AppTheme {
   // --- PALETTE DE COULEURS CONSTANTES ---
@@ -7,8 +8,16 @@ class AppTheme {
   static const Color _background = Color(0xFF0F172A); // Slate 900
   static const Color _surface = Color(0xFF1E293B); // Slate 800
   static const Color _error = Color(0xFFFB7185); // Soft Coral
-  static const Color _textPrimary = Color.fromARGB(251, 248, 250, 252); // Slate 50
+  static const Color _textPrimary = Color.fromARGB(
+    251,
+    248,
+    250,
+    252,
+  ); // Slate 50
   static const Color _textSecondary = Color(0xFF94A3B8); // Slate 400
+
+
+
 
   // --- THÈME DARK (Par défaut pour RegimLife) ---
   static final ThemeData darkTheme = ThemeData(
@@ -57,10 +66,7 @@ class AppTheme {
       elevation: 0, // Design plat (Flat Design)
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12), // Coins légèrement arrondis
-        side: BorderSide(
-          color: _textSecondary,
-          width: 1,
-        ), // Bordure subtile
+        side: BorderSide(color: _textSecondary, width: 1), // Bordure subtile
       ),
     ),
 
